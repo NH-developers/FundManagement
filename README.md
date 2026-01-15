@@ -186,19 +186,19 @@ https://developers.nonghyup.com/InquireCreditCardAuthorizationHistory.nh
 ```json
 {
     "Header": {
-        "Trtm": "112428",
+        "Trtm": "183400",
         "Rsms": "정상처리 되었습니다.",
         "ApiNm": "InquireBalance",
-        "IsTuno": "1233424",
-        "Tsymd": "20191212",
+        "IsTuno": "20260115000001834",
+        "Tsymd": "183500",
         "FintechApsno": "001",
-        "Iscd": "000013",
+        "Iscd": "003299",
         "Rpcd": "00000",
         "ApiSvcCd": "ReceivedTransferA"
     },
-    "FinAcno": "00820100000130000000000002067",
-    "Ldbl": "1100000000",
-    "RlpmAbamt": "1100000000"
+    "FinAcno": "00820100032990000000000028303",
+    "Ldbl": "500000000",
+    "RlpmAbamt": "500000000"
 }
 ```
 ### 3.3.4 잔액조회 Response Element
